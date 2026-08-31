@@ -16,7 +16,7 @@
           "Azure.Identity": "1.19.0",
           "Azure.Messaging.ServiceBus": "7.17.5",
           "Azure.Storage.Blobs": "12.28.0",
-          "BoldBI.EJ2.Pivot": "31.1.17",
+          "BoldBI.EJ2.Pivot": "31.1.24",
           "CsvHelper": "33.1.0",
           "DuckDB.NET.Data.Full": "1.4.3",
           "FuzzySharp": "2.0.2",
@@ -43,7 +43,7 @@
           "Parquet.Net": "4.16.4",
           "ParquetSharp": "23.0.0.1",
           "PuppeteerSharp": "24.40.0",
-          "SSH.NET": "2025.1.0",
+          "SSH.NET": "2026.0.0",
           "SkiaSharp": "3.116.1",
           "SkiaSharp.NativeAssets.Linux": "3.116.1",
           "SkiaSharp.NativeAssets.Win32": "3.116.1",
@@ -51,9 +51,9 @@
           "Snappier": "1.3.1",
           "StackExchange.Redis": "2.12.8",
           "Syncfusion.Dashboard.Server.Base.logger": "1.0.2",
-          "Syncfusion.Presentation.Net.Core": "28.1.33",
+          "Syncfusion.Presentation.Net.Core": "31.1.17",
           "Syncfusion.Server.Base.OnPremise.Encryption": "1.0.3",
-          "Syncfusion.XlsIO.Net.Core": "30.2.7",
+          "Syncfusion.XlsIO.Net.Core": "31.1.17",
           "System.Configuration.ConfigurationManager": "10.0.5",
           "System.Data.SQLite": "1.0.112",
           "System.Drawing.Common": "10.0.5",
@@ -61,23 +61,23 @@
           "System.Runtime.Caching": "10.0.5",
           "TimeZoneConverter": "3.3.0",
           "log4net": "3.3.0",
-          "Bold.Data.Analytics.Base": "16.2350.5.0",
-          "BoldBi.Ai.Core": "16.2.5.0",
-          "BoldBI.Dashboard.Service.Extensions": "16.2.5.0",
+          "Bold.Data.Analytics.Base": "16.3350.3.0",
+          "BoldBi.Ai.Core": "16.3.3.0",
+          "BoldBI.Dashboard.Service.Extensions": "16.3.3.0",
           "Syncfusion.BoldBI.Localization": "1.0.0.0",
-          "Syncfusion.Dashboard.Core.Configuration": "16.2.5.0",
-          "Syncfusion.Dashboard.Core": "16.2.5.0",
-          "Syncfusion.Dashboard.Core.JsonRepository": "16.2.5.0",
-          "Syncfusion.Dashboard.Core.XmlRepository": "16.2.5.0",
-          "Syncfusion.Dashboard.DataManager": "16.2.5.0",
-          "Syncfusion.Dashboard.Designer.Logger": "16.2.5.0",
-          "Syncfusion.Dashboard.Json.Base": "16.2.5.0",
-          "Syncfusion.Dashboard.Service.Base": "16.2.5.0",
-          "Syncfusion.Dashboard.Web.Data.Handler": "16.2.5.0",
-          "syncfusion.dashboard.web.oauth": "16.2.5.0",
-          "Syncfusion.Dashboard.Web.Serialization": "16.2.5.0",
-          "Syncfusion.Dashboard.Web.Serialization.DOM": "16.2.5.0",
-          "Syncfusion.Dashboard.Xml.Base": "16.2.5.0"
+          "Syncfusion.Dashboard.Core.Configuration": "16.3.3.0",
+          "Syncfusion.Dashboard.Core": "16.3.3.0",
+          "Syncfusion.Dashboard.Core.JsonRepository": "16.3.3.0",
+          "Syncfusion.Dashboard.Core.XmlRepository": "16.3.3.0",
+          "Syncfusion.Dashboard.DataManager": "16.3.3.0",
+          "Syncfusion.Dashboard.Designer.Logger": "16.3.3.0",
+          "Syncfusion.Dashboard.Json.Base": "16.3.3.0",
+          "Syncfusion.Dashboard.Service.Base": "16.3.3.0",
+          "Syncfusion.Dashboard.Web.Data.Handler": "16.3.3.0",
+          "syncfusion.dashboard.web.oauth": "16.3.3.0",
+          "Syncfusion.Dashboard.Web.Serialization": "16.3.3.0",
+          "Syncfusion.Dashboard.Web.Serialization.DOM": "16.3.3.0",
+          "Syncfusion.Dashboard.Xml.Base": "16.3.3.0"
         },
         "runtime": {
           "Syncfusion.Dashboard.Designer.Web.Service.dll": {}
@@ -238,22 +238,22 @@
           }
         }
       },
-      "BoldBI.EJ2.Pivot/31.1.17": {
+      "BoldBI.EJ2.Pivot/31.1.24": {
         "dependencies": {
-          "Syncfusion.XlsIO.Net.Core": "30.2.7"
+          "Syncfusion.XlsIO.Net.Core": "31.1.17"
         },
         "runtime": {
-          "lib/net8.0/BoldBI.EJ2.Pivot.dll": {
-            "assemblyVersion": "16.3140.0.1",
-            "fileVersion": "31.1.17.0"
+          "lib/netstandard2.1/BoldBI.EJ2.Pivot.dll": {
+            "assemblyVersion": "31.1.24.0",
+            "fileVersion": "31.1.24.0"
           }
         }
       },
-      "BouncyCastle.Cryptography/2.6.2": {
+      "BouncyCastle.Cryptography/2.7.0": {
         "runtime": {
           "lib/net6.0/BouncyCastle.Cryptography.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.6.2.46322"
+            "fileVersion": "2.7.0.16391"
           }
         }
       },
@@ -1295,14 +1295,14 @@
           }
         }
       },
-      "SSH.NET/2025.1.0": {
+      "SSH.NET/2026.0.0": {
         "dependencies": {
-          "BouncyCastle.Cryptography": "2.6.2"
+          "BouncyCastle.Cryptography": "2.7.0"
         },
         "runtime": {
-          "lib/net9.0/Renci.SshNet.dll": {
-            "assemblyVersion": "2025.1.0.1",
-            "fileVersion": "2025.1.0.1"
+          "lib/net10.0/Renci.SshNet.dll": {
+            "assemblyVersion": "2026.0.0.1",
+            "fileVersion": "2026.0.0.1"
           }
         }
       },
@@ -1318,11 +1318,11 @@
           }
         }
       },
-      "Syncfusion.Compression.Net.Core/30.2.7": {
+      "Syncfusion.Compression.Net.Core/31.1.17": {
         "runtime": {
           "lib/net9.0/Syncfusion.Compression.Portable.dll": {
-            "assemblyVersion": "30.2.7.0",
-            "fileVersion": "30.2.7.0"
+            "assemblyVersion": "31.1.17.0",
+            "fileVersion": "31.1.17.0"
           }
         }
       },
@@ -1334,35 +1334,35 @@
           }
         }
       },
-      "Syncfusion.Licensing/30.2.7": {
+      "Syncfusion.Licensing/31.1.17": {
         "runtime": {
           "lib/net9.0/Syncfusion.Licensing.dll": {
-            "assemblyVersion": "30.2.7.0",
-            "fileVersion": "30.2.7.0"
+            "assemblyVersion": "31.1.17.0",
+            "fileVersion": "31.1.17.0"
           }
         }
       },
-      "Syncfusion.OfficeChart.Net.Core/28.1.33": {
+      "Syncfusion.OfficeChart.Net.Core/31.1.17": {
         "dependencies": {
-          "Syncfusion.Compression.Net.Core": "30.2.7"
+          "Syncfusion.Compression.Net.Core": "31.1.17"
         },
         "runtime": {
           "lib/net9.0/Syncfusion.OfficeChart.Portable.dll": {
-            "assemblyVersion": "28.1.33.0",
-            "fileVersion": "28.1.33.0"
+            "assemblyVersion": "31.1.17.0",
+            "fileVersion": "31.1.17.0"
           }
         }
       },
-      "Syncfusion.Presentation.Net.Core/28.1.33": {
+      "Syncfusion.Presentation.Net.Core/31.1.17": {
         "dependencies": {
-          "Syncfusion.Compression.Net.Core": "30.2.7",
-          "Syncfusion.Licensing": "30.2.7",
-          "Syncfusion.OfficeChart.Net.Core": "28.1.33"
+          "Syncfusion.Compression.Net.Core": "31.1.17",
+          "Syncfusion.Licensing": "31.1.17",
+          "Syncfusion.OfficeChart.Net.Core": "31.1.17"
         },
         "runtime": {
           "lib/net9.0/Syncfusion.Presentation.Portable.dll": {
-            "assemblyVersion": "28.1.33.0",
-            "fileVersion": "28.1.33.0"
+            "assemblyVersion": "31.1.17.0",
+            "fileVersion": "31.1.17.0"
           }
         }
       },
@@ -1374,15 +1374,15 @@
           }
         }
       },
-      "Syncfusion.XlsIO.Net.Core/30.2.7": {
+      "Syncfusion.XlsIO.Net.Core/31.1.17": {
         "dependencies": {
-          "Syncfusion.Compression.Net.Core": "30.2.7",
-          "Syncfusion.Licensing": "30.2.7"
+          "Syncfusion.Compression.Net.Core": "31.1.17",
+          "Syncfusion.Licensing": "31.1.17"
         },
         "runtime": {
           "lib/net9.0/Syncfusion.XlsIO.Portable.dll": {
-            "assemblyVersion": "30.2.7.0",
-            "fileVersion": "30.2.7.0"
+            "assemblyVersion": "31.1.17.0",
+            "fileVersion": "31.1.17.0"
           }
         }
       },
@@ -1621,27 +1621,27 @@
           }
         }
       },
-      "Bold.Data.Analytics.Base/16.2350.5.0": {
+      "Bold.Data.Analytics.Base/16.3350.3.0": {
         "runtime": {
           "Bold.Data.Analytics.Base.dll": {
-            "assemblyVersion": "16.2350.5.0",
-            "fileVersion": "16.2350.5.0"
+            "assemblyVersion": "16.3350.3.0",
+            "fileVersion": "16.3350.3.0"
           }
         }
       },
-      "BoldBi.Ai.Core/16.2.5.0": {
+      "BoldBi.Ai.Core/16.3.3.0": {
         "runtime": {
           "BoldBi.Ai.Core.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "BoldBI.Dashboard.Service.Extensions/16.2.5.0": {
+      "BoldBI.Dashboard.Service.Extensions/16.3.3.0": {
         "runtime": {
           "BoldBI.Dashboard.Service.Extensions.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
@@ -1653,107 +1653,107 @@
           }
         }
       },
-      "Syncfusion.Dashboard.Core.Configuration/16.2.5.0": {
+      "Syncfusion.Dashboard.Core.Configuration/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Core.Configuration.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Core/16.2.5.0": {
+      "Syncfusion.Dashboard.Core/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Core.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Core.JsonRepository/16.2.5.0": {
+      "Syncfusion.Dashboard.Core.JsonRepository/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Core.JsonRepository.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Core.XmlRepository/16.2.5.0": {
+      "Syncfusion.Dashboard.Core.XmlRepository/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Core.XmlRepository.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.DataManager/16.2.5.0": {
+      "Syncfusion.Dashboard.DataManager/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.DataManager.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Designer.Logger/16.2.5.0": {
+      "Syncfusion.Dashboard.Designer.Logger/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Designer.Logger.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Json.Base/16.2.5.0": {
+      "Syncfusion.Dashboard.Json.Base/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Json.Base.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Service.Base/16.2.5.0": {
+      "Syncfusion.Dashboard.Service.Base/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Service.Base.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Web.Data.Handler/16.2.5.0": {
+      "Syncfusion.Dashboard.Web.Data.Handler/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Web.Data.Handler.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "syncfusion.dashboard.web.oauth/16.2.5.0": {
+      "syncfusion.dashboard.web.oauth/16.3.3.0": {
         "runtime": {
           "syncfusion.dashboard.web.oauth.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Web.Serialization/16.2.5.0": {
+      "Syncfusion.Dashboard.Web.Serialization/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Web.Serialization.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Web.Serialization.DOM/16.2.5.0": {
+      "Syncfusion.Dashboard.Web.Serialization.DOM/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Web.Serialization.DOM.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       },
-      "Syncfusion.Dashboard.Xml.Base/16.2.5.0": {
+      "Syncfusion.Dashboard.Xml.Base/16.3.3.0": {
         "runtime": {
           "Syncfusion.Dashboard.Xml.Base.dll": {
-            "assemblyVersion": "16.2.5.0",
-            "fileVersion": "16.2.5.0"
+            "assemblyVersion": "16.3.3.0",
+            "fileVersion": "16.3.3.0"
           }
         }
       }
@@ -1863,19 +1863,19 @@
       "path": "azure.storage.common/12.27.0",
       "hashPath": "azure.storage.common.12.27.0.nupkg.sha512"
     },
-    "BoldBI.EJ2.Pivot/31.1.17": {
+    "BoldBI.EJ2.Pivot/31.1.24": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-JqxO9YMC0HhwzKlpO+WsDueJHi5uNChpsTmnTovN0YVF9geCjV2pXnXurY+12Zw94O6zyqqyoLfSp79p5rCylg==",
-      "path": "boldbi.ej2.pivot/31.1.17",
-      "hashPath": "boldbi.ej2.pivot.31.1.17.nupkg.sha512"
+      "sha512": "sha512-+VVSHglGkauNr4u5Ti4tycUi4gkj7wrlD9O5l1geZ0AHD5SnW95XYFSCh34dCUpf35neeF4362la5TJmww5EMQ==",
+      "path": "boldbi.ej2.pivot/31.1.24",
+      "hashPath": "boldbi.ej2.pivot.31.1.24.nupkg.sha512"
     },
-    "BouncyCastle.Cryptography/2.6.2": {
+    "BouncyCastle.Cryptography/2.7.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-7oWOcvnntmMKNzDLsdxAYqApt+AjpRpP2CShjMfIa3umZ42UQMvH0tl1qAliYPNYO6vTdcGMqnRrCPmsfzTI1w==",
-      "path": "bouncycastle.cryptography/2.6.2",
-      "hashPath": "bouncycastle.cryptography.2.6.2.nupkg.sha512"
+      "sha512": "sha512-U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw==",
+      "path": "bouncycastle.cryptography/2.7.0",
+      "hashPath": "bouncycastle.cryptography.2.7.0.nupkg.sha512"
     },
     "CsvHelper/33.1.0": {
       "type": "package",
@@ -2395,12 +2395,12 @@
       "path": "snappier/1.3.1",
       "hashPath": "snappier.1.3.1.nupkg.sha512"
     },
-    "SSH.NET/2025.1.0": {
+    "SSH.NET/2026.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-jrnbtf0ItVaXAe6jE8X/kSLa6uC+0C+7W1vepcnRQB/rD88qy4IxG7Lf1FIbWmkoc4iVXv0pKrz+Wc6J4ngmHw==",
-      "path": "ssh.net/2025.1.0",
-      "hashPath": "ssh.net.2025.1.0.nupkg.sha512"
+      "sha512": "sha512-Yu9dirPq8l3oaat0+OQ7K0nUf5MmYltpia5UGqsApTG4zTPvBC1cxbNnC3NERij26dUST0A3Ef1QdHSn5ArbWQ==",
+      "path": "ssh.net/2026.0.0",
+      "hashPath": "ssh.net.2026.0.0.nupkg.sha512"
     },
     "StackExchange.Redis/2.12.8": {
       "type": "package",
@@ -2409,12 +2409,12 @@
       "path": "stackexchange.redis/2.12.8",
       "hashPath": "stackexchange.redis.2.12.8.nupkg.sha512"
     },
-    "Syncfusion.Compression.Net.Core/30.2.7": {
+    "Syncfusion.Compression.Net.Core/31.1.17": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-iQP+5hauksMHspYR/NEze4pHhtgZPPD9MhdKwlGGbdqclHlb5YB/W6tDdPt5URodGwi4J60YOVb3GKtkW86VAA==",
-      "path": "syncfusion.compression.net.core/30.2.7",
-      "hashPath": "syncfusion.compression.net.core.30.2.7.nupkg.sha512"
+      "sha512": "sha512-5qcQZ0y8N23OqGalbXAMVmSC+tu0MCvy6UttBmEVEGL3E2nBJVDfvB2UAxM7HtQUOh437IPTtMzmBRLzF7fovA==",
+      "path": "syncfusion.compression.net.core/31.1.17",
+      "hashPath": "syncfusion.compression.net.core.31.1.17.nupkg.sha512"
     },
     "Syncfusion.Dashboard.Server.Base.logger/1.0.2": {
       "type": "package",
@@ -2423,26 +2423,26 @@
       "path": "syncfusion.dashboard.server.base.logger/1.0.2",
       "hashPath": "syncfusion.dashboard.server.base.logger.1.0.2.nupkg.sha512"
     },
-    "Syncfusion.Licensing/30.2.7": {
+    "Syncfusion.Licensing/31.1.17": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-/GxoELnBR3KOjxIaDMJL+A3bvOetO3FpkmoAFu5bMEC1+oav8JaxE6X4LeUbrdIyuJfJUdi6cKEOA21ZIm6VBQ==",
-      "path": "syncfusion.licensing/30.2.7",
-      "hashPath": "syncfusion.licensing.30.2.7.nupkg.sha512"
+      "sha512": "sha512-fn34HiICC5yhdHMf+hJ00e9ajrzuip81qXYvpbp93vB/dDDai6IYZzFxalXF1XJcJPOFJV/AlZMT81doq4BJ2A==",
+      "path": "syncfusion.licensing/31.1.17",
+      "hashPath": "syncfusion.licensing.31.1.17.nupkg.sha512"
     },
-    "Syncfusion.OfficeChart.Net.Core/28.1.33": {
+    "Syncfusion.OfficeChart.Net.Core/31.1.17": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-8HS7q3NYpvSHe9FKPvAyJf0FB1LyHXL5NgathrueaSXKMNaRA7hgCM/XdDth4Mxk4p0N6Yk2SB+3WhZ6WhIVzw==",
-      "path": "syncfusion.officechart.net.core/28.1.33",
-      "hashPath": "syncfusion.officechart.net.core.28.1.33.nupkg.sha512"
+      "sha512": "sha512-3yas/DsPVCvjEllFtxgDol8TRpCGrZCTFT4t7CbW+T09DWmB3AO42PuSn5UHL+bbgrxS/i+RF8ey79QJNqW4sA==",
+      "path": "syncfusion.officechart.net.core/31.1.17",
+      "hashPath": "syncfusion.officechart.net.core.31.1.17.nupkg.sha512"
     },
-    "Syncfusion.Presentation.Net.Core/28.1.33": {
+    "Syncfusion.Presentation.Net.Core/31.1.17": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-XSkuhtBm4moiePHnMwgivUzruJx0aFrVfhqXPAdnRlQuetgtRUd/qV6u6Kjrij7K27z6khUFdodwUgJtBFP07Q==",
-      "path": "syncfusion.presentation.net.core/28.1.33",
-      "hashPath": "syncfusion.presentation.net.core.28.1.33.nupkg.sha512"
+      "sha512": "sha512-DckKSNkbBi1re3rRsssaTxar0rbUaUIlzF710/azvj1S/NPTuBdOKiMuNufjtPY+k3xLaKiOUdl3RJf5qcGNVg==",
+      "path": "syncfusion.presentation.net.core/31.1.17",
+      "hashPath": "syncfusion.presentation.net.core.31.1.17.nupkg.sha512"
     },
     "Syncfusion.Server.Base.OnPremise.Encryption/1.0.3": {
       "type": "package",
@@ -2451,12 +2451,12 @@
       "path": "syncfusion.server.base.onpremise.encryption/1.0.3",
       "hashPath": "syncfusion.server.base.onpremise.encryption.1.0.3.nupkg.sha512"
     },
-    "Syncfusion.XlsIO.Net.Core/30.2.7": {
+    "Syncfusion.XlsIO.Net.Core/31.1.17": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-uNuO1ZEMkrcydnnur/BwQAtXs/x4cgtKbBwwsmVA7P3dwu33J/73CtzDTln4yxHDPSLINfBUtbthFF5YsNR3kw==",
-      "path": "syncfusion.xlsio.net.core/30.2.7",
-      "hashPath": "syncfusion.xlsio.net.core.30.2.7.nupkg.sha512"
+      "sha512": "sha512-6eSzRAOD7GO2WQ+pX9i9WtmLNqz5cah6+m/+z97x6KQ/DVOVQlon5pHbsncpXHl/3P/1+eRaUBhbn3HM25Eqow==",
+      "path": "syncfusion.xlsio.net.core/31.1.17",
+      "hashPath": "syncfusion.xlsio.net.core.31.1.17.nupkg.sha512"
     },
     "System.ClientModel/1.9.0": {
       "type": "package",
@@ -2577,17 +2577,17 @@
       "path": "zstdsharp.port/0.7.2",
       "hashPath": "zstdsharp.port.0.7.2.nupkg.sha512"
     },
-    "Bold.Data.Analytics.Base/16.2350.5.0": {
+    "Bold.Data.Analytics.Base/16.3350.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "BoldBi.Ai.Core/16.2.5.0": {
+    "BoldBi.Ai.Core/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "BoldBI.Dashboard.Service.Extensions/16.2.5.0": {
+    "BoldBI.Dashboard.Service.Extensions/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -2597,67 +2597,67 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Core.Configuration/16.2.5.0": {
+    "Syncfusion.Dashboard.Core.Configuration/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Core/16.2.5.0": {
+    "Syncfusion.Dashboard.Core/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Core.JsonRepository/16.2.5.0": {
+    "Syncfusion.Dashboard.Core.JsonRepository/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Core.XmlRepository/16.2.5.0": {
+    "Syncfusion.Dashboard.Core.XmlRepository/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.DataManager/16.2.5.0": {
+    "Syncfusion.Dashboard.DataManager/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Designer.Logger/16.2.5.0": {
+    "Syncfusion.Dashboard.Designer.Logger/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Json.Base/16.2.5.0": {
+    "Syncfusion.Dashboard.Json.Base/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Service.Base/16.2.5.0": {
+    "Syncfusion.Dashboard.Service.Base/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Web.Data.Handler/16.2.5.0": {
+    "Syncfusion.Dashboard.Web.Data.Handler/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "syncfusion.dashboard.web.oauth/16.2.5.0": {
+    "syncfusion.dashboard.web.oauth/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Web.Serialization/16.2.5.0": {
+    "Syncfusion.Dashboard.Web.Serialization/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Web.Serialization.DOM/16.2.5.0": {
+    "Syncfusion.Dashboard.Web.Serialization.DOM/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Dashboard.Xml.Base/16.2.5.0": {
+    "Syncfusion.Dashboard.Xml.Base/16.3.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""

@@ -1,6 +1,6 @@
 /*!
 *  filename: ej1.grid.all.js
-*  version : 16.2.5
+*  version : 16.3.3
 *  Copyright Syncfusion Inc. 2001 - 2026. All rights reserved.
 *  Use of this code is subject to the terms of our license.
 *  A copy of the current license can be obtained at any time by e-mailing
@@ -13354,6 +13354,7 @@
                 width: "auto",                
                 height: 0,                
                 enableTouchScroll: true,                
+                enableMacTouchpadScroll: true, // Enabled for Grid; BoldBIDashboardScroller activates it only on macOS.
                 allowVirtualScrolling: false,                
                 virtualScrollMode: "normal",                
                 frozenRows: 0,                

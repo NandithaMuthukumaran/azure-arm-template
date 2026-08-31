@@ -1,6 +1,6 @@
 /*!
 *  filename: ej1.common.all.js
-*  version : 16.2.5
+*  version : 16.3.3
 *  Copyright Syncfusion Inc. 2001 - 2026. All rights reserved.
 *  Use of this code is subject to the terms of our license.
 *  A copy of the current license can be obtained at any time by e-mailing
@@ -7303,6 +7303,8 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
 
             enableTouchScroll: true,
 
+            enableMacTouchpadScroll: false,
+
             enabled: true,
 
             create: null,
@@ -7320,7 +7322,8 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
 
         dataTypes: {
             buttonSize: "number",
-            scrollOneStepBy: "number"
+            scrollOneStepBy: "number",
+            enableMacTouchpadScroll: "boolean"
         },
         observables: ["scrollTop", "scrollLeft"],
         scrollTop: BoldBIDashboard.util.valueFunction("scrollTop"),
@@ -7352,6 +7355,7 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
             this.element.addClass("e-widget");
             this.content();
             this._browser = BoldBIDashboard.browserInfo().name;
+            this._isMac = this._isMacPlatform();
             this._wheelStart = true;
             this._eleHeight = this.model.height;
             this._eleWidth = this.model.width;
@@ -7583,6 +7587,11 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
                                 this._on(this.content(), "mousedown touchstart", { d: this._hScrollbar._scrollData }, this._mouseDownOnContent);
                         }
                         break;
+                    case "enableMacTouchpadScroll" :
+                        // Wheel events use the vertical scrollbar as the primary target when both scrollbars exist.
+                        // Rebinding affects future wheel input only; the current scroll position and wheel-stop timer are retained.
+                        this._refreshMouseWheelEvent(this._vScrollbar ? this._vScrollbar._scrollData : this._hScrollbar ? this._hScrollbar._scrollData : null);
+                        break;
                     case "scrollOneStepBy" : 
                         if (this._vScrollbar) {
                             this._vScrollbar._scrollData.scrollOneStepBy = option[prop];
@@ -7661,8 +7670,7 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
                 thumbMove: BoldBIDashboard.proxy(this._thumbMove, this),
             });
             var scrollbar = bbdesigner$(div).BoldBIDashboardScrollBar("instance");
-            (orientation === BoldBIDashboard.ScrollBar.Orientation.Vertical || !isOtherScroll) && this._off(this.element, this._browser == "msie" ? "wheel mousewheel" : "mousewheel DOMMouseScroll", this._mouseWheel)
-                ._on(this.element, this._browser == "msie" ? "wheel mousewheel" : "mousewheel DOMMouseScroll", { d: scrollbar._scrollData }, this._mouseWheel);
+            (orientation === BoldBIDashboard.ScrollBar.Orientation.Vertical || !isOtherScroll) && this._refreshMouseWheelEvent(scrollbar._scrollData);
             if (orientation === BoldBIDashboard.ScrollBar.Orientation.Horizontal) {
                 this._scrollXdata = scrollbar._scrollData;
             }
@@ -7673,6 +7681,19 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
             }
             scrollbar._enabled = this.model.enabled;
             return scrollbar;
+        },
+
+        _getWheelEvents: function () {
+            if (this._isMac && this.model.enableMacTouchpadScroll && this._browser != "msie")
+                return "wheel";
+            var wheelEvents = this._browser == "msie" ? "wheel mousewheel" : "mousewheel DOMMouseScroll";
+            return wheelEvents;
+        },
+
+        _refreshMouseWheelEvent: function (scrollData) {
+            this._off(this.element, "wheel mousewheel DOMMouseScroll", this._mouseWheel);
+            if (scrollData)
+                this._on(this.element, this._getWheelEvents(), { d: scrollData }, this._mouseWheel);
         },
 
         _updateScrollbar: function (orientation, isOtherScroll) {
@@ -7934,6 +7955,11 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
             return t !== start;
         },
 
+        _isMacPlatform: function () {
+            var platform = navigator.userAgentData && navigator.userAgentData.platform ? navigator.userAgentData.platform : navigator.platform;
+            return !BoldBIDashboard.isNullOrUndefined(platform) && /^mac/i.test(platform);
+        },
+
         _mouseWheel: function (e) {
 			 if (this._vScrollbar && e.ctrlKey )
                     return;
@@ -7942,45 +7968,67 @@ window.BoldBIDashboard = window.SyncfusionBoldBIDashboard = window.SyncfusionBol
             if (!e.data || !this.model.enabled) return;
             var delta = 0, data = e.data.d, ori = e, direction;
             e = e.originalEvent;
+            var isMacWheelEvent = this._isMac && this.model.enableMacTouchpadScroll && e.type === "wheel" && !BoldBIDashboard.isNullOrUndefined(e.deltaY);
             this._wheelStart && this._trigger("wheelStart", { originalEvent: e, scrollData: ori.data.d });
             this._wheelStart = false;
             clearTimeout(bbdesigner$.data(this, 'timer'));
-            if (this._wheelx != 1 && (e.wheelDeltaX == 0 || e.wheelDeltaY == 0))
-                this._wheelx = 1;
-            if (navigator.platform.indexOf("Mac") == 0 && (this._wheelx == 0)) {
-                if (this._browser == "webkit" || this._browser == "chrome")
-                    return true;
-            }
-            if (this._browser == "mozilla")
-                e.axis == e.HORIZONTAL_AXIS ? data = this._scrollXdata : this._scrollYdata;
-            else if (this._browser == "msie") {
-                if ((e.type == "wheel")) delta = e.deltaX / 120;
-                if ((e.type == "mousewheel" && e.shiftKey)) {
-                    data = this._scrollXdata;
-                    e.preventDefault ? e.preventDefault() : (e.returnValue = false);
+            if (isMacWheelEvent) {
+                var deltaX = e.deltaX || 0, deltaY = e.deltaY || 0, isHorizontalWheel = Math.abs(deltaX) > Math.abs(deltaY), pixelDelta = isHorizontalWheel ? deltaX : deltaY;
+                data = isHorizontalWheel ? this._scrollXdata : this._scrollYdata;
+                // Let the containing page handle input when the requested grid axis is unavailable.
+                if (!data || !data.scrollOneStepBy)
+                    return;
+                if (e.deltaMode === 1)
+                    pixelDelta *= 16;
+                else if (e.deltaMode === 2) {
+                    var scrollbarForSize = isHorizontalWheel ? this._hScrollbar : this._vScrollbar;
+                    if (!scrollbarForSize || !scrollbarForSize.model.viewportSize)
+                        return;
+                    pixelDelta *= scrollbarForSize.model.viewportSize;
                 }
+                delta = pixelDelta / data.scrollOneStepBy;
             }
-            else if (this._wheelx && e.wheelDeltaX != 0 && e.wheelDeltaY == 0 && this._scrollXdata)
-                data = this._scrollXdata;
-            if (e.wheelDeltaX == 0) this._wheelx = e.wheelDeltaX;
-            if (e.wheelDelta) {
-                if (navigator.platform.indexOf("Mac") === 0) { 
-                    if ((Math.abs(e.wheelDelta) !== 120)) {
-                        delta = -e.wheelDelta / 240;
-                        delta = delta / 2;
-                    } else {
-                        delta = -e.wheelDelta / 80;
+            else {
+                if (this._wheelx != 1 && (e.wheelDeltaX == 0 || e.wheelDeltaY == 0))
+                    this._wheelx = 1;
+                if (this._isMac && (this._wheelx == 0)) {
+                    if (this._browser == "webkit" || this._browser == "chrome")
+                        return true;
+                }
+                if (this._browser == "mozilla")
+                    e.axis == e.HORIZONTAL_AXIS ? (data = this._scrollXdata) : (data = this._scrollYdata);
+                else if (this._browser == "msie") {
+                    if ((e.type == "wheel")) delta = e.deltaX / 120;
+                    if ((e.type == "mousewheel" && e.shiftKey)) {
+                        data = this._scrollXdata;
+                        e.preventDefault ? e.preventDefault() : (e.returnValue = false);
                     }
-                } else {
-                    delta = -e.wheelDelta / 120;
                 }
-                if (window.opera) {
-                    if (parseFloat(window.opera.version, 10) < 10)
-                        delta = -delta;
-                }
-            } else if (e.detail) delta = e.detail / 3;
+                else if (this._wheelx && e.wheelDeltaX != 0 && e.wheelDeltaY == 0 && this._scrollXdata)
+                    data = this._scrollXdata;
+                if (e.wheelDeltaX == 0) this._wheelx = e.wheelDeltaX;
+                if (e.wheelDelta) {
+                    if (this._isMac) {
+                        if ((Math.abs(e.wheelDelta) !== 120)) {
+                            delta = -e.wheelDelta / 240;
+                            delta = delta / 2;
+                        } else {
+                            delta = -e.wheelDelta / 80;
+                        }
+                    } else {
+                        delta = -e.wheelDelta / 120;
+                    }
+                    if (window.opera) {
+                        if (parseFloat(window.opera.version, 10) < 10)
+                            delta = -delta;
+                    }
+                } else if (e.detail) delta = e.detail / 3;
+            }
             if (!delta) return;            
-            if ((ori.originalEvent))
+            // WheelEvent delta is positive down; legacy wheelDelta is positive up.
+            if (isMacWheelEvent)
+                direction = delta > 0 ? -1 : 1;
+            else if ((ori.originalEvent))
                 if (ori.originalEvent.wheelDelta && ori.originalEvent.wheelDelta > 0 || ori.originalEvent.detail && ori.originalEvent.detail < 0) direction = -1;
                 else direction = 1;
             if (this._changeTop(data, delta * data.scrollOneStepBy, "wheel", e)) {

@@ -34,7 +34,7 @@ def load_standalone_table_resource() -> None:
        
 
   
-        load_info = pipeline.run(map(lambda row: dict(row._mapping), rows), table_name="{7}")
+        load_info = pipeline.run({13}, table_name="{7}")
         print(load_info)
 
 if __name__ == "__main__":

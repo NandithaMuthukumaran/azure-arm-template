@@ -39,7 +39,7 @@
           "Polly": "8.6.6",
           "Quartz": "3.18.1",
           "Renci.SshNet.Async": "1.4.0",
-          "SSH.NET": "2025.1.0",
+          "SSH.NET": "2026.0.0",
           "SharpCompress": "0.48.0",
           "Snappier": "1.3.1",
           "Snowflake.Data": "5.5.0",
@@ -187,11 +187,11 @@
           }
         }
       },
-      "BouncyCastle.Cryptography/2.6.2": {
+      "BouncyCastle.Cryptography/2.7.0": {
         "runtime": {
           "lib/net6.0/BouncyCastle.Cryptography.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.6.2.46322"
+            "fileVersion": "2.7.0.16391"
           }
         }
       },
@@ -685,7 +685,7 @@
       },
       "MimeKit/4.16.0": {
         "dependencies": {
-          "BouncyCastle.Cryptography": "2.6.2",
+          "BouncyCastle.Cryptography": "2.7.0",
           "System.Security.Cryptography.Pkcs": "10.0.10"
         },
         "runtime": {
@@ -1020,7 +1020,7 @@
       },
       "Renci.SshNet.Async/1.4.0": {
         "dependencies": {
-          "SSH.NET": "2025.1.0"
+          "SSH.NET": "2026.0.0"
         },
         "runtime": {
           "lib/netstandard1.3/Renci.SshNet.Async.dll": {
@@ -1085,7 +1085,7 @@
           "Apache.Arrow": "14.0.2",
           "Azure.Storage.Blobs": "12.28.0",
           "Azure.Storage.Common": "12.27.0",
-          "BouncyCastle.Cryptography": "2.6.2",
+          "BouncyCastle.Cryptography": "2.7.0",
           "Google.Cloud.Storage.V1": "4.14.0",
           "Mono.Unix": "7.1.0-final.1.21458.1",
           "Newtonsoft.Json": "13.0.4",
@@ -1147,14 +1147,14 @@
           }
         }
       },
-      "SSH.NET/2025.1.0": {
+      "SSH.NET/2026.0.0": {
         "dependencies": {
-          "BouncyCastle.Cryptography": "2.6.2"
+          "BouncyCastle.Cryptography": "2.7.0"
         },
         "runtime": {
-          "lib/net9.0/Renci.SshNet.dll": {
-            "assemblyVersion": "2025.1.0.1",
-            "fileVersion": "2025.1.0.1"
+          "lib/net10.0/Renci.SshNet.dll": {
+            "assemblyVersion": "2026.0.0.1",
+            "fileVersion": "2026.0.0.1"
           }
         }
       },
@@ -1723,12 +1723,12 @@
       "path": "azure.storage.common/12.27.0",
       "hashPath": "azure.storage.common.12.27.0.nupkg.sha512"
     },
-    "BouncyCastle.Cryptography/2.6.2": {
+    "BouncyCastle.Cryptography/2.7.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-7oWOcvnntmMKNzDLsdxAYqApt+AjpRpP2CShjMfIa3umZ42UQMvH0tl1qAliYPNYO6vTdcGMqnRrCPmsfzTI1w==",
-      "path": "bouncycastle.cryptography/2.6.2",
-      "hashPath": "bouncycastle.cryptography.2.6.2.nupkg.sha512"
+      "sha512": "sha512-U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw==",
+      "path": "bouncycastle.cryptography/2.7.0",
+      "hashPath": "bouncycastle.cryptography.2.7.0.nupkg.sha512"
     },
     "ClickHouse.Client/7.14.0": {
       "type": "package",
@@ -2241,12 +2241,12 @@
       "path": "snowflake.data/5.5.0",
       "hashPath": "snowflake.data.5.5.0.nupkg.sha512"
     },
-    "SSH.NET/2025.1.0": {
+    "SSH.NET/2026.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-jrnbtf0ItVaXAe6jE8X/kSLa6uC+0C+7W1vepcnRQB/rD88qy4IxG7Lf1FIbWmkoc4iVXv0pKrz+Wc6J4ngmHw==",
-      "path": "ssh.net/2025.1.0",
-      "hashPath": "ssh.net.2025.1.0.nupkg.sha512"
+      "sha512": "sha512-Yu9dirPq8l3oaat0+OQ7K0nUf5MmYltpia5UGqsApTG4zTPvBC1cxbNnC3NERij26dUST0A3Ef1QdHSn5ArbWQ==",
+      "path": "ssh.net/2026.0.0",
+      "hashPath": "ssh.net.2026.0.0.nupkg.sha512"
     },
     "Std.UriTemplate/2.0.8": {
       "type": "package",
@@ -2398,7 +2398,7 @@
     "Syncfusion.XlsIO.Net.Core/22.1.37": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-XsYUnK8v0tktUQXPzBNjrnd4Kidnq1MWv4US8pTYVLQn+2wgmnwf4z8b26ew+SUPqPXvzpsBvucx2/Kr6xDktQ==",
+      "sha512": "sha512-JRxHmQ4o4ncorNdj4mnPR6SqRmBWUFpDtHAoDRQgU+St6T2l0qMfJDuRoaWctS7Wvm4cYEB5BF4ctzx6iYeQhQ==",
       "path": "syncfusion.xlsio.net.core/22.1.37",
       "hashPath": "syncfusion.xlsio.net.core.22.1.37.nupkg.sha512"
     },

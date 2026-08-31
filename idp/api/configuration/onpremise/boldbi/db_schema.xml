@@ -1147,4 +1147,19 @@
 		<EnableAIFeature>EnableAIFeature</EnableAIFeature>
 		<IsAISummariesEnabledGlobally>IsAISummariesEnabledGlobally</IsAISummariesEnabledGlobally>
 	</DB_AICredentials>
+	<DB_UpgradeOperationHistory>
+		<DB_TableName>UpgradeOperationHistory</DB_TableName>
+		<JobId>JobId</JobId>
+		<ParentJobId>ParentJobId</ParentJobId>
+		<OperationType>OperationType</OperationType>
+		<PreviousVersion>PreviousVersion</PreviousVersion>
+		<TargetVersion>TargetVersion</TargetVersion>
+		<UpgradeType>UpgradeType</UpgradeType>
+		<Status>Status</Status>
+		<StartedAt>StartedAt</StartedAt>
+		<CompletedAt>CompletedAt</CompletedAt>
+		<InitiatedByName>InitiatedByName</InitiatedByName>
+		<InitiatedByEmail>InitiatedByEmail</InitiatedByEmail>
+		<RollbackMode>RollbackMode</RollbackMode>
+	</DB_UpgradeOperationHistory>
 </DB_SyncUMP>
