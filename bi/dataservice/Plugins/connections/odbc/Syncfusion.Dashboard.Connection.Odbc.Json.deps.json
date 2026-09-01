@@ -63,8 +63,8 @@
         },
         "runtime": {
           "Syncfusion.Dashboard.Connection.Odbc.Model.dll": {
-            "assemblyVersion": "16.3.3.0",
-            "fileVersion": "16.3.3.0"
+            "assemblyVersion": "16.3.5.0",
+            "fileVersion": "16.3.5.0"
           }
         }
       }
